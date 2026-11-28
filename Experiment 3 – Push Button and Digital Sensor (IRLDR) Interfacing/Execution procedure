@@ -1,0 +1,37 @@
+Connect the required sensor and LED according to the corresponding connection table.
+
+
+
+Connect Arduino UNO to the computer.
+
+
+
+Open Arduino IDE.
+
+
+
+Save each .ino program in a separate local folder with the same name as the sketch.
+
+
+
+Select Tools → Board → Arduino UNO.
+
+
+
+Select the appropriate COM port.
+
+
+
+Click Verify and then Upload.
+
+
+
+Open Serial Monitor at 9600 baud.
+
+
+
+Press the button, place an object near the IR sensor or cover the LDR sensor.
+
+
+
+Observe the LED status and Serial Monitor messages.
