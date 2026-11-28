@@ -1,0 +1,11 @@
+Execution procedure
+1. Connect the push button between D2 and GND.
+2. Connect the relay module to Arduino UNO.
+3. Connect the motor, flyback diode and external DC supply according to the connection table.
+4. Open Arduino IDE.
+5. Save Motor_Relay.ino inside a local folder named Motor_Relay.
+6. Select Tools → Board → Arduino UNO.
+7. Select the appropriate COM port.
+8. Click Verify and then Upload.
+9. Open Serial Monitor at 9600 baud.
+10. Press and release the push button to observe motor operation.
