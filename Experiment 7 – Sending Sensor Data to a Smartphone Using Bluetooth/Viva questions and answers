@@ -1,0 +1,241 @@
+## Experiment 7: Bluetooth Sensor Data Transmission
+
+**Q1. What is Bluetooth?**
+
+Ans: Bluetooth is a short-range wireless communication technology used to exchange data between electronic devices.
+
+**Q2. What frequency band does Bluetooth use?**
+
+Ans: The 2.4 GHz ISM frequency band.
+
+**Q3. What is HC-05?**
+
+Ans: A Bluetooth Classic module used for wireless serial communication.
+
+**Q4. What is the typical communication range of HC-05?**
+
+Ans: Approximately 10 meters under suitable conditions.
+
+**Q5. Which communication protocol is used between Arduino and HC-05?**
+
+Ans: UART serial communication.
+
+**Q6. What is the full form of UART?**
+
+Ans: Universal Asynchronous Receiver Transmitter.
+
+**Q7. What is the full form of TX?**
+
+Ans: Transmit.
+
+**Q8. What is the full form of RX?**
+
+Ans: Receive.
+
+**Q9. How are TX and RX pins connected?**
+
+Ans: The TX pin of one device is connected to the RX pin of the other device.
+
+**Q10. What is serial communication?**
+
+Ans: A communication method in which data bits are transmitted sequentially.
+
+**Q11. What is asynchronous communication?**
+
+Ans: Communication that does not require a shared clock signal between devices.
+
+**Q12. What is baud rate?**
+
+Ans: The number of signal symbols transmitted per second.
+
+**Q13. What baud rate is used in this experiment?**
+
+Ans: 9600 baud.
+
+**Q14. What is the SoftwareSerial library?**
+
+Ans: An Arduino library that enables serial communication using additional digital pins.
+
+**Q15. Why is SoftwareSerial used?**
+
+Ans: To communicate with the Bluetooth module while retaining hardware serial communication for debugging.
+
+**Q16. Which Arduino pins are used for Bluetooth communication?**
+
+Ans: Digital pin 10 for RX and digital pin 11 for TX.
+
+**Q17. Which Arduino pin connects to HC-05 TXD?**
+
+Ans: Digital pin 10.
+
+**Q18. Which Arduino pin connects to HC-05 RXD?**
+
+Ans: Digital pin 11 through a suitable voltage divider.
+
+**Q19. What is the purpose of bluetooth.begin(9600)?**
+
+Ans: To initialize Bluetooth serial communication at 9600 baud.
+
+**Q20. What is the purpose of bluetooth.print()?**
+
+Ans: To transmit data through the Bluetooth serial interface.
+
+**Q21. What is the purpose of bluetooth.println()?**
+
+Ans: To transmit data followed by a new line.
+
+**Q22. What is Bluetooth pairing?**
+
+Ans: The process of establishing a trusted relationship between Bluetooth devices.
+
+**Q23. What are common default HC-05 pairing PINs?**
+
+Ans: 1234 or 0000, depending on the module configuration.
+
+**Q24. What are the operating modes of HC-05?**
+
+Ans: Master mode and slave mode.
+
+**Q25. What is master mode?**
+
+Ans: A mode in which the Bluetooth module can initiate connections with compatible devices.
+
+**Q26. What is slave mode?**
+
+Ans: A mode in which the Bluetooth module accepts connections from another compatible device.
+
+**Q27. What is AT command mode?**
+
+Ans: A configuration mode used to modify Bluetooth module settings.
+
+**Q28. What is data mode?**
+
+Ans: A mode used for normal wireless data communication.
+
+**Q29. What is SPP?**
+
+Ans: Serial Port Profile.
+
+**Q30. What is the purpose of SPP?**
+
+Ans: To provide serial communication over Bluetooth Classic.
+
+**Q31. What is BLE?**
+
+Ans: Bluetooth Low Energy.
+
+**Q32. Does HC-05 support BLE?**
+
+Ans: No. HC-05 is a Bluetooth Classic module.
+
+**Q33. What is the difference between Bluetooth Classic and BLE?**
+
+Ans: Bluetooth Classic is suitable for continuous data communication, whereas BLE is optimized for low-power communication.
+
+**Q34. What is the logic voltage of HC-05?**
+
+Ans: Generally 3.3V.
+
+**Q35. What is the GPIO logic voltage of Arduino UNO?**
+
+Ans: 5V.
+
+**Q36. Why is a voltage divider required?**
+
+Ans: To reduce the Arduino 5V transmit signal to approximately 3.3V for HC-05 RXD.
+
+**Q37. What resistor values are used in the voltage divider?**
+
+Ans: 1K ohm and 2K ohms.
+
+**Q38. What is the voltage divider formula?**
+
+Ans: Vout = Vin * R2 / (R1 + R2).
+
+**Q39. What is the voltage divider output in this experiment?**
+
+Ans: Approximately 3.33V.
+
+**Q40. What is DHT11?**
+
+Ans: A digital temperature and relative humidity sensor.
+
+**Q41. Which parameters are measured in this experiment?**
+
+Ans: Temperature and relative humidity.
+
+**Q42. Which Arduino pin is connected to DHT11?**
+
+Ans: Digital pin 2.
+
+**Q43. Which library is used for DHT11?**
+
+Ans: The DHT sensor library by Adafruit.
+
+**Q44. What is the purpose of dht.readTemperature()?**
+
+Ans: To read temperature in degree Celsius.
+
+**Q45. What is the purpose of dht.readHumidity()?**
+
+Ans: To read relative humidity as a percentage.
+
+**Q46. What is the purpose of isnan()?**
+
+Ans: To detect invalid sensor readings.
+
+**Q47. What is the sensor reading interval?**
+
+Ans: Approximately two seconds.
+
+**Q48. Is Internet connectivity required for Bluetooth communication?**
+
+Ans: No. Bluetooth supports direct wireless communication between compatible devices.
+
+**Q49. Can HC-05 communicate with Android smartphones?**
+
+Ans: Yes, using compatible Bluetooth Classic serial terminal applications.
+
+**Q50. Can HC-05 communicate with an ordinary iPhone serial terminal app?**
+
+Ans: Generally no, because generic Bluetooth Classic SPP access is restricted on iOS.
+
+**Q51. Does ESP8266 have built-in Bluetooth?**
+
+Ans: No. ESP8266 has built-in Wi-Fi but not Bluetooth.
+
+**Q52. Does the original ESP32 support Bluetooth?**
+
+Ans: Yes. The original ESP32 supports Bluetooth Classic and Bluetooth Low Energy.
+
+**Q53. What is the difference between Bluetooth and Wi-Fi?**
+
+Ans: Bluetooth is mainly used for short-range device communication, while Wi-Fi is commonly used for network and Internet connectivity.
+
+**Q54. What happens when the smartphone disconnects?**
+
+Ans: Arduino continues reading the sensor, but the smartphone does not receive new readings until reconnection.
+
+**Q55. Does Bluetooth require a physical cable between the smartphone and Arduino?**
+
+Ans: No. Bluetooth provides wireless communication.
+
+**Q56. What is wireless sensor monitoring?**
+
+Ans: Collecting and observing sensor measurements through wireless communication.
+
+**Q57. What are the advantages of Bluetooth communication?**
+
+Ans: Low cost, simple connectivity, wireless transmission and no Internet requirement.
+
+**Q58. What are the disadvantages of Bluetooth communication?**
+
+Ans: Limited range, potential interference and compatibility limitations.
+
+**Q59. What are the applications of this experiment?**
+
+Ans: Wireless weather stations, smart homes, agriculture and environmental monitoring.
+
+**Q60. What is the objective of this experiment?**
+
+Ans: To interface a Bluetooth module and sensor with Arduino and transmit sensor readings wirelessly to a smartphone.
