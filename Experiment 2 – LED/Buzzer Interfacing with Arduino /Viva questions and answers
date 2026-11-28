@@ -1,0 +1,221 @@
+## Experiment 2: LED and Buzzer Interfacing
+
+**Q1. What is the full form of LED?**
+
+Ans: Light Emitting Diode.
+
+**Q2. What is an LED?**
+
+Ans: A semiconductor device that emits light when forward current flows through it.
+
+**Q3. What are the terminals of an LED?**
+
+Ans: Anode and cathode.
+
+**Q4. Which terminal of an LED is positive?**
+
+Ans: Anode.
+
+**Q5. Which terminal of an LED is negative?**
+
+Ans: Cathode.
+
+**Q6. How can the terminals of a standard LED be identified?**
+
+Ans: The longer lead is generally the anode, and the shorter lead is generally the cathode.
+
+**Q7. Why is a resistor connected in series with an LED?**
+
+Ans: To limit the current and protect the LED from damage.
+
+**Q8. What resistor value is used in our experiment?**
+
+Ans: 330 ohms.
+
+**Q9. What is a buzzer?**
+
+Ans: An electronic device that produces an audible sound when activated.
+
+**Q10. What are the common types of buzzers?**
+
+Ans: Active buzzers and passive buzzers.
+
+**Q11. What is an active buzzer?**
+
+Ans: A buzzer containing an internal oscillator that produces sound when supplied with suitable DC power.
+
+**Q12. What is a passive buzzer?**
+
+Ans: A buzzer that requires an oscillating electrical signal to produce sound.
+
+**Q13. What is the difference between an active and passive buzzer?**
+
+Ans: An active buzzer has an internal oscillator, whereas a passive buzzer requires an external oscillating signal.
+
+**Q14. Which type of buzzer is used in our experiment?**
+
+Ans: An active-HIGH buzzer module.
+
+**Q15. Which Arduino pin is connected to the LED?**
+
+Ans: Digital pin 8.
+
+**Q16. Which Arduino pin is connected to the buzzer?**
+
+Ans: Digital pin 9.
+
+**Q17. What is the purpose of pinMode()?**
+
+Ans: To configure an Arduino pin as input or output.
+
+**Q18. What is the purpose of digitalWrite()?**
+
+Ans: To set a digital output pin to HIGH or LOW.
+
+**Q19. What happens when the LED pin is HIGH?**
+
+Ans: The LED turns ON in our circuit.
+
+**Q20. What happens when the LED pin is LOW?**
+
+Ans: The LED turns OFF.
+
+**Q21. What voltage does HIGH approximately represent on Arduino UNO?**
+
+Ans: 5 volts.
+
+**Q22. What voltage does LOW approximately represent?**
+
+Ans: 0 volts.
+
+**Q23. What is the purpose of delay()?**
+
+Ans: To pause program execution for a specified number of milliseconds.
+
+**Q24. What does delay(1000) represent?**
+
+Ans: A delay of one second.
+
+**Q25. What does delay(2000) represent?**
+
+Ans: A delay of two seconds.
+
+**Q26. What is the ON duration in this experiment?**
+
+Ans: One second.
+
+**Q27. What is the OFF duration in this experiment?**
+
+Ans: Two seconds.
+
+**Q28. What is the total time period of the switching cycle?**
+
+Ans: Approximately three seconds.
+
+**Q29. What is the frequency of the switching cycle?**
+
+Ans: Approximately 0.333 Hz.
+
+**Q30. What is duty cycle?**
+
+Ans: The percentage of a complete time period during which a signal remains active.
+
+**Q31. What is the duty cycle formula?**
+
+Ans: Duty Cycle = (ON Time / Total Time Period) * 100.
+
+**Q32. What is the duty cycle in our experiment?**
+
+Ans: Approximately 33.33%.
+
+**Q33. What is PWM?**
+
+Ans: Pulse Width Modulation.
+
+**Q34. Can PWM be used to control LED brightness?**
+
+Ans: Yes, by varying the duty cycle of a sufficiently fast PWM signal.
+
+**Q35. What is the purpose of Serial.begin(9600)?**
+
+Ans: To initialize serial communication at 9600 baud.
+
+**Q36. What is the purpose of Serial.println()?**
+
+Ans: To print data to the Serial Monitor followed by a new line.
+
+**Q37. What is the purpose of setup()?**
+
+Ans: To initialize pins and serial communication.
+
+**Q38. What is the purpose of loop()?**
+
+Ans: To execute the LED and buzzer switching operations repeatedly.
+
+**Q39. What is a breadboard?**
+
+Ans: A device used to build and test electronic circuits without soldering.
+
+**Q40. What is GND?**
+
+Ans: Ground, which provides the reference voltage and current return path.
+
+**Q41. What happens if an LED is connected in reverse polarity?**
+
+Ans: It normally does not glow and may be damaged if its reverse voltage rating is exceeded.
+
+**Q42. What happens if an LED is connected without a resistor?**
+
+Ans: Excessive current may damage the LED or microcontroller pin.
+
+**Q43. What is Ohm's Law?**
+
+Ans: Voltage equals current multiplied by resistance, V = I * R.
+
+**Q44. What is the recommended operating current per Arduino UNO I/O pin?**
+
+Ans: 20 mA per pin, subject to the total current limits of the microcontroller.
+
+**Q45. Can a high-current buzzer be directly connected to an Arduino GPIO pin?**
+
+Ans: No. A suitable transistor or driver circuit is required.
+
+**Q46. What is an actuator?**
+
+Ans: A device that converts a control signal into a physical action.
+
+**Q47. Is a buzzer an actuator?**
+
+Ans: Yes. It converts an electrical signal into sound.
+
+**Q48. Is an LED an output device?**
+
+Ans: Yes. It provides visual indication.
+
+**Q49. What is the disadvantage of delay()?**
+
+Ans: It blocks the main program from performing other operations during the delay.
+
+**Q50. Which function can be used for non-blocking timing?**
+
+Ans: millis().
+
+**Q51. Can an LED be interfaced with ESP8266?**
+
+Ans: Yes, using suitable GPIO pins and a current-limiting resistor.
+
+**Q52. What is the GPIO logic voltage of ESP8266?**
+
+Ans: 3.3 volts.
+
+**Q53. What are the applications of LEDs?**
+
+Ans: Status indicators, displays, traffic signals, lighting and warning systems.
+
+**Q54. What are the applications of buzzers?**
+
+Ans: Alarm systems, timers, security systems and audible warning systems.
+
+**Q55. What is the objective of this experiment?**
+
+Ans: To demonstrate digital output control by interfacing an LED and buzzer with Arduino and operating them at specified time intervals.
