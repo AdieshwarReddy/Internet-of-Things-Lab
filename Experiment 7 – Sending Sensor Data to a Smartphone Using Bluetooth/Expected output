@@ -1,0 +1,14 @@
+Expected output
+Arduino Serial Monitor
+IoT Lab - Experiment 7
+Bluetooth Sensor Data Transmission
+-------------------------
+Temperature: 28.0 C
+Humidity: 65.0 %
+-------------------------
+Temperature: 29.0 C
+Humidity: 64.0 %
+-------------------------
+Temperature: 30.0 C
+Humidity: 62.0 %
+-------------------------
