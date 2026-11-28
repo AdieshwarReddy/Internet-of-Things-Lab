@@ -1,0 +1,24 @@
+Arduino UNO Serial Monitor:
+IoT Lab - Experiment 1
+Board: Arduino UNO
+Board initialized successfully.
+Starting LED test...
+LED ON
+LED OFF
+LED ON
+LED OFF
+LED ON
+LED OFF
+
+
+ESP8266 Serial Monitor:
+IoT Lab - Experiment 1
+Board: ESP8266 NodeMCU
+Board initialized successfully.
+Starting LED test...
+LED ON
+LED OFF
+LED ON
+LED OFF
+LED ON
+LED OFF
