@@ -1,0 +1,241 @@
+## Experiment 10: ThingSpeak Data Retrieval
+
+**Q1. What is IoT?**
+
+Ans: The Internet of Things is a network of physical devices capable of collecting and exchanging data through communication networks.
+
+**Q2. What is ThingSpeak?**
+
+Ans: An IoT analytics platform used to collect, store, retrieve, visualize and analyze sensor data.
+
+**Q3. Which company develops ThingSpeak?**
+
+Ans: MathWorks.
+
+**Q4. What is ESP8266?**
+
+Ans: A low-cost microcontroller with integrated Wi-Fi connectivity.
+
+**Q5. What is NodeMCU?**
+
+Ans: A development board commonly based on the ESP8266 microcontroller.
+
+**Q6. What is cloud data retrieval?**
+
+Ans: The process of accessing information stored on remote cloud servers.
+
+**Q7. What is cloud storage?**
+
+Ans: Storing data on remote servers accessible through a network.
+
+**Q8. What is a ThingSpeak channel?**
+
+Ans: A storage space used to collect and organize IoT data.
+
+**Q9. How many data fields can a ThingSpeak channel contain?**
+
+Ans: Up to eight data fields.
+
+**Q10. What is a Channel ID?**
+
+Ans: A unique numerical identifier assigned to a ThingSpeak channel.
+
+**Q11. What is an API?**
+
+Ans: Application Programming Interface.
+
+**Q12. What is an API key?**
+
+Ans: A credential used to authorize access to an API.
+
+**Q13. What is a Read API Key?**
+
+Ans: A key used to authorize retrieval of data from a private ThingSpeak channel.
+
+**Q14. What is a Write API Key?**
+
+Ans: A key used to authorize uploading data to a ThingSpeak channel.
+
+**Q15. Which API key is used in this experiment?**
+
+Ans: The Read API Key.
+
+**Q16. Is a Write API Key required for data retrieval?**
+
+Ans: No.
+
+**Q17. Can a public ThingSpeak channel be read without an API key?**
+
+Ans: Generally yes, if the channel is publicly accessible.
+
+**Q18. What is the difference between public and private channels?**
+
+Ans: Public channels allow public access to their data, while private channels require appropriate authorization.
+
+**Q19. Which parameter is retrieved from Field 1?**
+
+Ans: Temperature.
+
+**Q20. Which parameter is retrieved from Field 2?**
+
+Ans: Relative humidity.
+
+**Q21. Is a DHT11 sensor required for this experiment?**
+
+Ans: No. The program retrieves previously stored sensor readings from the cloud.
+
+**Q22. What is the difference between Experiment 9 and Experiment 10?**
+
+Ans: Experiment 9 uploads sensor readings to ThingSpeak, while Experiment 10 retrieves stored readings from ThingSpeak.
+
+**Q23. Which library provides Wi-Fi connectivity?**
+
+Ans: ESP8266WiFi library.
+
+**Q24. Which library is used for cloud communication?**
+
+Ans: ThingSpeak library by MathWorks.
+
+**Q25. What is the purpose of WiFi.begin()?**
+
+Ans: To initiate connection to a Wi-Fi network.
+
+**Q26. What is the purpose of WiFi.status()?**
+
+Ans: To check the current Wi-Fi connection status.
+
+**Q27. What is WL_CONNECTED?**
+
+Ans: A constant representing a successfully established Wi-Fi connection.
+
+**Q28. What is SSID?**
+
+Ans: Service Set Identifier, commonly known as the Wi-Fi network name.
+
+**Q29. What is the purpose of WiFi.localIP()?**
+
+Ans: To obtain the local IP address assigned to ESP8266.
+
+**Q30. What is WiFiClient?**
+
+Ans: A class used to establish network client connections.
+
+**Q31. What is the purpose of ThingSpeak.begin()?**
+
+Ans: To initialize ThingSpeak communication using a network client.
+
+**Q32. What is the purpose of ThingSpeak.readMultipleFields()?**
+
+Ans: To retrieve multiple field values from the latest channel entry.
+
+**Q33. What is the purpose of ThingSpeak.getFieldAsFloat()?**
+
+Ans: To obtain a retrieved field value as a floating-point number.
+
+**Q34. What is the purpose of ThingSpeak.getFieldAsString()?**
+
+Ans: To obtain a retrieved field value as a string.
+
+**Q35. Why is the float data type used?**
+
+Ans: To store temperature and humidity values that may contain decimal points.
+
+**Q36. What does response code 200 indicate?**
+
+Ans: A successful operation.
+
+**Q37. What does HTTP response code 401 indicate?**
+
+Ans: Unauthorized access.
+
+**Q38. What does HTTP response code 404 indicate?**
+
+Ans: The requested resource was not found.
+
+**Q39. What does HTTP response code 400 indicate?**
+
+Ans: A bad or invalid request.
+
+**Q40. What is HTTP?**
+
+Ans: Hypertext Transfer Protocol.
+
+**Q41. What is HTTPS?**
+
+Ans: Hypertext Transfer Protocol Secure, which uses encryption to protect communication.
+
+**Q42. What is REST API?**
+
+Ans: An API designed according to REST architectural principles for accessing and managing resources.
+
+**Q43. What is the purpose of an HTTP GET request?**
+
+Ans: To retrieve information from a server.
+
+**Q44. What is the retrieval interval used in this experiment?**
+
+Ans: Approximately 20 seconds.
+
+**Q45. Why is a delay maintained between retrieval operations?**
+
+Ans: To avoid excessive requests and provide a suitable monitoring interval.
+
+**Q46. What baud rate is used in this experiment?**
+
+Ans: 115200 baud.
+
+**Q47. What happens when Wi-Fi disconnects?**
+
+Ans: ESP8266 attempts to reconnect before retrieving further data.
+
+**Q48. What happens when an incorrect Read API Key is used?**
+
+Ans: Access to a private channel may fail and an error response is returned.
+
+**Q49. What happens when a required field contains no data?**
+
+Ans: The program displays a missing field data message.
+
+**Q50. What happens when no new readings are uploaded?**
+
+Ans: The latest available stored readings may be retrieved repeatedly.
+
+**Q51. Does retrieving data remove it from ThingSpeak?**
+
+Ans: No. Data retrieval does not normally modify or delete stored channel data.
+
+**Q52. Can multiple devices retrieve data from the same channel?**
+
+Ans: Yes, subject to access permissions and service limits.
+
+**Q53. Can ThingSpeak provide historical sensor readings?**
+
+Ans: Yes. Its APIs support access to stored historical channel entries.
+
+**Q54. What is data visualization?**
+
+Ans: Representing information using graphs, charts and other visual formats.
+
+**Q55. What is remote monitoring?**
+
+Ans: Observing the condition or data of a device from another location.
+
+**Q56. Why should private API keys not be published on GitHub?**
+
+Ans: Exposed keys may allow unauthorized access to private channel data.
+
+**Q57. What is the difference between WiFiClient and WiFiClientSecure?**
+
+Ans: WiFiClient provides ordinary network communication, while WiFiClientSecure supports encrypted TLS connections.
+
+**Q58. What are the advantages of cloud data retrieval?**
+
+Ans: Remote access, centralized storage, easy monitoring and access to previously stored data.
+
+**Q59. What are the applications of this experiment?**
+
+Ans: Weather monitoring, smart agriculture, industrial monitoring, smart homes and IoT dashboards.
+
+**Q60. What is the objective of this experiment?**
+
+Ans: To retrieve temperature and humidity readings from ThingSpeak using ESP8266 and display them on Serial Monitor.
