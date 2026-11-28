@@ -1,0 +1,241 @@
+## Experiment 8: Bluetooth LED Control
+
+**Q1. What is Bluetooth?**
+
+Ans: A short-range wireless communication technology used to exchange data between compatible electronic devices.
+
+**Q2. What is HC-05?**
+
+Ans: A Bluetooth Classic module used for wireless serial communication.
+
+**Q3. Which frequency band is used by Bluetooth?**
+
+Ans: The 2.4 GHz ISM frequency band.
+
+**Q4. What is the typical range of HC-05?**
+
+Ans: Approximately 10 meters under suitable conditions.
+
+**Q5. What is the full form of LED?**
+
+Ans: Light Emitting Diode.
+
+**Q6. What is an LED?**
+
+Ans: A semiconductor device that emits light when forward current flows through it.
+
+**Q7. What are the terminals of an LED?**
+
+Ans: Anode and cathode.
+
+**Q8. Why is a resistor connected to an LED?**
+
+Ans: To limit current and protect the LED and Arduino output pin.
+
+**Q9. Which Arduino pin is connected to the LED?**
+
+Ans: Digital pin 8.
+
+**Q10. What resistor value is used with the LED?**
+
+Ans: 330 ohms.
+
+**Q11. Which communication protocol is used between Arduino and HC-05?**
+
+Ans: UART.
+
+**Q12. What is the full form of UART?**
+
+Ans: Universal Asynchronous Receiver Transmitter.
+
+**Q13. What is the full form of TX?**
+
+Ans: Transmit.
+
+**Q14. What is the full form of RX?**
+
+Ans: Receive.
+
+**Q15. Which Arduino pins are used for Bluetooth communication?**
+
+Ans: Digital pin 10 for RX and digital pin 11 for TX.
+
+**Q16. Which library is used for Bluetooth serial communication?**
+
+Ans: SoftwareSerial library.
+
+**Q17. What is the purpose of SoftwareSerial?**
+
+Ans: To enable serial communication using additional Arduino digital pins.
+
+**Q18. What is the baud rate used in this experiment?**
+
+Ans: 9600 baud.
+
+**Q19. What is the purpose of bluetooth.begin()?**
+
+Ans: To initialize Bluetooth serial communication at the specified baud rate.
+
+**Q20. What is the purpose of bluetooth.available()?**
+
+Ans: To determine how many received bytes are available for reading.
+
+**Q21. What is the purpose of bluetooth.read()?**
+
+Ans: To read the next received byte from the serial buffer.
+
+**Q22. What is the purpose of bluetooth.println()?**
+
+Ans: To transmit data followed by a newline sequence.
+
+**Q23. What is a serial buffer?**
+
+Ans: A temporary memory area used to store serial data awaiting processing.
+
+**Q24. Which command turns ON the LED?**
+
+Ans: Character '1'.
+
+**Q25. Which command turns OFF the LED?**
+
+Ans: Character '0'.
+
+**Q26. What happens when an invalid command is received?**
+
+Ans: Arduino sends an invalid command message and retains the previous LED state.
+
+**Q27. What is the initial LED state?**
+
+Ans: OFF.
+
+**Q28. What is the purpose of pinMode()?**
+
+Ans: To configure an Arduino pin as INPUT, OUTPUT or INPUT_PULLUP.
+
+**Q29. What is the purpose of digitalWrite()?**
+
+Ans: To set a digital output pin to HIGH or LOW.
+
+**Q30. What is the difference between HIGH and LOW?**
+
+Ans: HIGH represents logic 1, while LOW represents logic 0.
+
+**Q31. What is the difference between '1' and 1 in C++?**
+
+Ans: '1' is a character literal, while 1 is an integer literal.
+
+**Q32. What is ASCII?**
+
+Ans: American Standard Code for Information Interchange.
+
+**Q33. What is the ASCII value of character '1'?**
+
+Ans: 49.
+
+**Q34. What is the ASCII value of character '0'?**
+
+Ans: 48.
+
+**Q35. Why is the char data type used?**
+
+Ans: To store the character received through Bluetooth communication.
+
+**Q36. What is a newline character?**
+
+Ans: A control character represented by '\n' that indicates a new line.
+
+**Q37. What is a carriage return character?**
+
+Ans: A control character represented by '\r' that returns the cursor to the beginning of a line.
+
+**Q38. Why are newline and carriage return ignored?**
+
+Ans: Bluetooth terminal applications may append them to commands, and they should not be treated as invalid control commands.
+
+**Q39. What is Bluetooth pairing?**
+
+Ans: Establishing a trusted relationship between compatible Bluetooth devices.
+
+**Q40. What are common default pairing PINs for HC-05?**
+
+Ans: 1234 or 0000, depending on the module configuration.
+
+**Q41. What is SPP?**
+
+Ans: Serial Port Profile.
+
+**Q42. What is the purpose of SPP?**
+
+Ans: To provide serial communication over Bluetooth Classic.
+
+**Q43. What is the logic voltage of HC-05?**
+
+Ans: Generally 3.3V.
+
+**Q44. Why is a voltage divider used?**
+
+Ans: To reduce the Arduino 5V transmit signal to approximately 3.3V for HC-05 RXD.
+
+**Q45. What resistor values are used in the voltage divider?**
+
+Ans: 1K ohm and 2K ohms.
+
+**Q46. What is the output voltage of the voltage divider?**
+
+Ans: Approximately 3.33V.
+
+**Q47. What is an acknowledgment message?**
+
+Ans: A response confirming that a command has been received and processed.
+
+**Q48. Is this experiment bidirectional communication?**
+
+Ans: Yes. The smartphone sends commands and Arduino sends acknowledgment messages.
+
+**Q49. Is Internet connectivity required?**
+
+Ans: No. Bluetooth communication works directly between compatible devices.
+
+**Q50. Does ESP8266 have built-in Bluetooth?**
+
+Ans: No. ESP8266 provides built-in Wi-Fi but not Bluetooth.
+
+**Q51. Can HC-05 be interfaced with ESP8266?**
+
+Ans: Yes, through suitable UART connections and compatible electrical levels.
+
+**Q52. Can HC-05 be used with ordinary iPhone serial terminal applications?**
+
+Ans: Generally no, because generic Bluetooth Classic SPP access is restricted on iOS.
+
+**Q53. What happens when Bluetooth disconnects?**
+
+Ans: No new commands are received, and the LED retains its previous state in this implementation.
+
+**Q54. What is remote device control?**
+
+Ans: Controlling an electronic device from another location using a communication technology.
+
+**Q55. Can this experiment be extended to control multiple LEDs?**
+
+Ans: Yes, by assigning additional output pins and command characters.
+
+**Q56. Can a relay be controlled using Bluetooth?**
+
+Ans: Yes, using a suitable relay module and appropriate control circuitry.
+
+**Q57. Can LED brightness be controlled through Bluetooth?**
+
+Ans: Yes, using PWM on a PWM-capable Arduino pin and suitable brightness commands.
+
+**Q58. What are the advantages of Bluetooth LED control?**
+
+Ans: Wireless operation, simple implementation, low cost and no Internet requirement.
+
+**Q59. What are the applications of Bluetooth-based device control?**
+
+Ans: Smart homes, wireless lighting, robotics, appliance automation and remote switching.
+
+**Q60. What is the objective of this experiment?**
+
+Ans: To interface Bluetooth with Arduino and control an LED using the characters '1' and '0' received from a smartphone.
