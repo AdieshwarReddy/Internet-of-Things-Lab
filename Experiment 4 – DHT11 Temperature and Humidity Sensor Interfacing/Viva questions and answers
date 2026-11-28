@@ -1,0 +1,241 @@
+## Experiment 4: DHT11 Temperature and Humidity Sensor
+
+**Q1. What is DHT11?**
+
+Ans: DHT11 is a digital sensor used to measure temperature and relative humidity.
+
+**Q2. What does DHT stand for?**
+
+Ans: Digital Humidity and Temperature.
+
+**Q3. What parameters are measured by DHT11?**
+
+Ans: Temperature and relative humidity.
+
+**Q4. What is temperature?**
+
+Ans: Temperature represents the degree of hotness or coldness of an object or environment.
+
+**Q5. What is humidity?**
+
+Ans: Humidity represents the amount of water vapor present in the atmosphere.
+
+**Q6. What is relative humidity?**
+
+Ans: The ratio of actual water vapor pressure to saturation vapor pressure at the same temperature, expressed as a percentage.
+
+**Q7. What is the temperature measurement range of DHT11?**
+
+Ans: Typically 0 to 50 degree Celsius.
+
+**Q8. What is the humidity measurement range of DHT11?**
+
+Ans: Typically 20% to 90% relative humidity, depending on the sensor specification.
+
+**Q9. What is the temperature accuracy of DHT11?**
+
+Ans: Approximately +/- 2 degree Celsius.
+
+**Q10. What is the humidity accuracy of DHT11?**
+
+Ans: Approximately +/- 5% relative humidity.
+
+**Q11. What is the operating voltage of DHT11?**
+
+Ans: Typically 3.3V to 5.5V, depending on the sensor model.
+
+**Q12. Is DHT11 an analog or digital sensor?**
+
+Ans: It is a digital sensor.
+
+**Q13. Which communication protocol is used by DHT11?**
+
+Ans: A proprietary single-wire digital communication protocol.
+
+**Q14. How many pins does a bare DHT11 sensor have?**
+
+Ans: Four pins.
+
+**Q15. What are the four pins of a bare DHT11 sensor?**
+
+Ans: VCC, DATA, NC and GND.
+
+**Q16. What does NC represent?**
+
+Ans: No Connection.
+
+**Q17. How many pins are commonly available on a DHT11 module?**
+
+Ans: Three pins: VCC, DATA and GND.
+
+**Q18. Which Arduino pin is connected to DHT11 in our experiment?**
+
+Ans: Digital pin 2.
+
+**Q19. Which library is used to interface DHT11?**
+
+Ans: The DHT sensor library by Adafruit.
+
+**Q20. What is the purpose of DHT.h?**
+
+Ans: It provides functions for initializing and reading supported DHT sensors.
+
+**Q21. What is the purpose of DHTTYPE?**
+
+Ans: To specify the type of DHT sensor being used.
+
+**Q22. What is the purpose of DHTPIN?**
+
+Ans: To define the Arduino pin connected to the sensor data terminal.
+
+**Q23. What is the purpose of dht.begin()?**
+
+Ans: To initialize the DHT sensor.
+
+**Q24. What is the purpose of dht.readTemperature()?**
+
+Ans: To read the temperature in degree Celsius by default.
+
+**Q25. What is the purpose of dht.readHumidity()?**
+
+Ans: To read relative humidity as a percentage.
+
+**Q26. How can temperature be directly read in Fahrenheit?**
+
+Ans: By using dht.readTemperature(true).
+
+**Q27. What is the purpose of isnan()?**
+
+Ans: To check whether a value is Not a Number, which may indicate an invalid sensor reading.
+
+**Q28. What does NaN stand for?**
+
+Ans: Not a Number.
+
+**Q29. Why is the float data type used?**
+
+Ans: To store temperature and humidity values that may contain decimal points.
+
+**Q30. Why is a two-second delay used?**
+
+Ans: To maintain a suitable interval between successive sensor readings.
+
+**Q31. What is the purpose of Serial Monitor?**
+
+Ans: To display temperature, humidity and other messages received from Arduino.
+
+**Q32. What baud rate is used in this experiment?**
+
+Ans: 9600 baud.
+
+**Q33. What is a thermistor?**
+
+Ans: A temperature-sensitive resistor whose resistance changes with temperature.
+
+**Q34. Which component measures temperature inside DHT11?**
+
+Ans: A thermistor.
+
+**Q35. What is the purpose of the humidity sensing element?**
+
+Ans: To detect changes in atmospheric humidity.
+
+**Q36. What is the purpose of the internal processing circuit?**
+
+Ans: To process sensor measurements and convert them into digital data.
+
+**Q37. How many bits are transmitted in a typical DHT11 data frame?**
+
+Ans: 40 bits.
+
+**Q38. What does the DHT11 data frame contain?**
+
+Ans: Humidity data, temperature data and a checksum.
+
+**Q39. What is a checksum?**
+
+Ans: A value used to detect errors in transmitted data.
+
+**Q40. Why is a pull-up resistor required for a bare DHT11 sensor?**
+
+Ans: To maintain the data line at HIGH when it is not actively driven.
+
+**Q41. What pull-up resistor value can be used?**
+
+Ans: A 10K-ohm resistor is commonly used.
+
+**Q42. What is the Celsius to Fahrenheit conversion formula?**
+
+Ans: F = (C * 9/5) + 32.
+
+**Q43. What is the Fahrenheit to Celsius conversion formula?**
+
+Ans: C = (F - 32) * 5/9.
+
+**Q44. What is the Celsius to Kelvin conversion formula?**
+
+Ans: K = C + 273.15.
+
+**Q45. Convert 28 degree Celsius into Fahrenheit.**
+
+Ans: 82.4 degree Fahrenheit.
+
+**Q46. Convert 30 degree Celsius into Fahrenheit.**
+
+Ans: 86 degree Fahrenheit.
+
+**Q47. What is DHT22?**
+
+Ans: A digital temperature and humidity sensor with generally better accuracy and a wider measurement range than DHT11.
+
+**Q48. What is the difference between DHT11 and DHT22?**
+
+Ans: DHT11 is generally cheaper, whereas DHT22 offers higher accuracy and a wider measurement range.
+
+**Q49. Can DHT11 be interfaced with ESP8266?**
+
+Ans: Yes, using a suitable GPIO pin and compatible supply and signal voltages.
+
+**Q50. Can DHT11 directly connect to the Internet?**
+
+Ans: No. It requires a microcontroller or another communication device.
+
+**Q51. Can DHT11 data be uploaded to an IoT cloud platform?**
+
+Ans: Yes, using an Internet-enabled microcontroller such as ESP8266.
+
+**Q52. Is DHT11 waterproof?**
+
+Ans: No. A standard DHT11 sensor should not be directly exposed to water.
+
+**Q53. What causes DHT11 reading failures?**
+
+Ans: Incorrect wiring, insufficient power, communication errors, incorrect sensor configuration or unsuitable reading intervals.
+
+**Q54. What are the advantages of DHT11?**
+
+Ans: Low cost, simple interfacing, low power consumption and digital output.
+
+**Q55. What are the disadvantages of DHT11?**
+
+Ans: Limited accuracy, limited measurement range and a relatively slow sampling rate.
+
+**Q56. What is environmental monitoring?**
+
+Ans: Measuring and observing environmental conditions such as temperature, humidity and air quality.
+
+**Q57. How is DHT11 used in smart agriculture?**
+
+Ans: It monitors environmental temperature and humidity around crops and greenhouses.
+
+**Q58. How is DHT11 used in smart homes?**
+
+Ans: It monitors indoor environmental conditions and can support automated ventilation or cooling systems.
+
+**Q59. What are the applications of DHT11?**
+
+Ans: Weather stations, smart agriculture, environmental monitoring, smart homes and basic IoT applications.
+
+**Q60. What is the objective of this experiment?**
+
+Ans: To interface DHT11 with Arduino and display temperature and humidity readings on the Serial Monitor.
