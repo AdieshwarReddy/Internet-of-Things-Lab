@@ -1,0 +1,241 @@
+## Experiment 9: ThingSpeak Data Upload
+
+**Q1. What is IoT?**
+
+Ans: The Internet of Things is a network of physical devices capable of collecting and exchanging data through communication networks.
+
+**Q2. What is ESP8266?**
+
+Ans: A low-cost microcontroller with integrated Wi-Fi connectivity.
+
+**Q3. What is NodeMCU?**
+
+Ans: A development board commonly based on the ESP8266 microcontroller.
+
+**Q4. What is the operating logic voltage of ESP8266?**
+
+Ans: 3.3V.
+
+**Q5. What is the architecture of ESP8266?**
+
+Ans: 32-bit architecture.
+
+**Q6. Which processor is used in ESP8266?**
+
+Ans: Tensilica L106.
+
+**Q7. What is the clock frequency of ESP8266?**
+
+Ans: Typically 80 MHz, configurable to 160 MHz.
+
+**Q8. Which Wi-Fi standards are supported by ESP8266?**
+
+Ans: IEEE 802.11 b/g/n.
+
+**Q9. Which Wi-Fi frequency band is supported by ESP8266?**
+
+Ans: 2.4 GHz.
+
+**Q10. Does ESP8266 support built-in Bluetooth?**
+
+Ans: No.
+
+**Q11. What is ThingSpeak?**
+
+Ans: An IoT analytics platform used to collect, store, visualize and analyze sensor data.
+
+**Q12. Which company develops ThingSpeak?**
+
+Ans: MathWorks.
+
+**Q13. What is cloud computing?**
+
+Ans: Delivery of computing resources and services through a network, commonly the Internet.
+
+**Q14. What is cloud storage?**
+
+Ans: Storing data on remote servers accessible through a network.
+
+**Q15. What is a ThingSpeak channel?**
+
+Ans: A storage space used to collect and organize IoT data.
+
+**Q16. How many data fields can a ThingSpeak channel contain?**
+
+Ans: Up to eight data fields.
+
+**Q17. What is a Channel ID?**
+
+Ans: A unique numerical identifier assigned to a ThingSpeak channel.
+
+**Q18. What is an API?**
+
+Ans: Application Programming Interface.
+
+**Q19. What is the purpose of an API?**
+
+Ans: To enable communication between software applications and devices.
+
+**Q20. What is an API key?**
+
+Ans: A credential used to authorize access to an API.
+
+**Q21. What is a Write API Key?**
+
+Ans: A key used to authorize uploading data to a ThingSpeak channel.
+
+**Q22. What is a Read API Key?**
+
+Ans: A key used to authorize retrieval of data from a private ThingSpeak channel.
+
+**Q23. What is the difference between Read and Write API Keys?**
+
+Ans: The Read API Key permits data retrieval, whereas the Write API Key permits data uploading.
+
+**Q24. Which parameter is stored in Field 1?**
+
+Ans: Temperature.
+
+**Q25. Which parameter is stored in Field 2?**
+
+Ans: Relative humidity.
+
+**Q26. What is DHT11?**
+
+Ans: A digital sensor used to measure temperature and relative humidity.
+
+**Q27. Which ESP8266 pin is connected to DHT11?**
+
+Ans: D2, corresponding to GPIO4.
+
+**Q28. What is GPIO?**
+
+Ans: General Purpose Input/Output.
+
+**Q29. Which library provides ESP8266 Wi-Fi connectivity?**
+
+Ans: ESP8266WiFi library.
+
+**Q30. Which library is used for ThingSpeak communication?**
+
+Ans: ThingSpeak library by MathWorks.
+
+**Q31. Which library is used for DHT11?**
+
+Ans: DHT sensor library by Adafruit.
+
+**Q32. What is the purpose of WiFi.begin()?**
+
+Ans: To initiate connection to a Wi-Fi network.
+
+**Q33. What is SSID?**
+
+Ans: Service Set Identifier, commonly known as the Wi-Fi network name.
+
+**Q34. What is the purpose of WiFi.status()?**
+
+Ans: To determine the current Wi-Fi connection status.
+
+**Q35. What does WL_CONNECTED represent?**
+
+Ans: A successfully established Wi-Fi connection.
+
+**Q36. What is the purpose of WiFi.localIP()?**
+
+Ans: To obtain the local IP address assigned to ESP8266.
+
+**Q37. What is an IP address?**
+
+Ans: A numerical address used to identify a device on an IP network.
+
+**Q38. What is WiFiClient?**
+
+Ans: A class used to establish network client connections.
+
+**Q39. What is the purpose of ThingSpeak.begin()?**
+
+Ans: To initialize ThingSpeak communication using a network client.
+
+**Q40. What is the purpose of ThingSpeak.setField()?**
+
+Ans: To assign a value to a specified ThingSpeak channel field.
+
+**Q41. What is the purpose of ThingSpeak.writeFields()?**
+
+Ans: To upload multiple field values to a ThingSpeak channel.
+
+**Q42. What does response code 200 indicate?**
+
+Ans: A successful operation.
+
+**Q43. What does HTTP response code 401 indicate?**
+
+Ans: Unauthorized access.
+
+**Q44. What is HTTP?**
+
+Ans: Hypertext Transfer Protocol.
+
+**Q45. What is HTTPS?**
+
+Ans: Hypertext Transfer Protocol Secure, which uses encryption to protect communication.
+
+**Q46. What is REST API?**
+
+Ans: An API designed according to REST architectural principles for accessing and managing resources.
+
+**Q47. What is data visualization?**
+
+Ans: Representing data using graphs, charts and other visual formats.
+
+**Q48. What is real-time monitoring?**
+
+Ans: Observing data as it is collected or with minimal delay.
+
+**Q49. What is the upload interval used in this experiment?**
+
+Ans: 20 seconds.
+
+**Q50. Why is a delay maintained between uploads?**
+
+Ans: To respect cloud platform update limits and avoid excessive requests.
+
+**Q51. What is the baud rate used in this experiment?**
+
+Ans: 115200 baud.
+
+**Q52. What happens when Wi-Fi disconnects?**
+
+Ans: ESP8266 attempts to reconnect before uploading further data.
+
+**Q53. What happens when DHT11 produces invalid readings?**
+
+Ans: An error message is displayed and the invalid data is not uploaded.
+
+**Q54. Can ThingSpeak store historical data?**
+
+Ans: Yes, uploaded channel entries can be stored and accessed later.
+
+**Q55. Can ThingSpeak monitor multiple sensors?**
+
+Ans: Yes, multiple sensor values can be assigned to different channel fields.
+
+**Q56. Can ThingSpeak data be accessed remotely?**
+
+Ans: Yes, through the Internet with appropriate access permissions.
+
+**Q57. Why should API keys not be uploaded to GitHub?**
+
+Ans: Exposed API keys may allow unauthorized users to access or modify channel data.
+
+**Q58. What are the advantages of ThingSpeak?**
+
+Ans: Cloud storage, remote monitoring, data visualization and IoT device integration.
+
+**Q59. What are the applications of this experiment?**
+
+Ans: Weather stations, smart agriculture, environmental monitoring, smart homes and industrial monitoring.
+
+**Q60. What is the objective of this experiment?**
+
+Ans: To upload temperature and humidity readings from ESP8266 and DHT11 to the ThingSpeak cloud platform.
