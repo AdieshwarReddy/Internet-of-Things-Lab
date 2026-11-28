@@ -1,0 +1,10 @@
+Expected output
+Serial Monitor output:
+IoT Lab - Experiment 5
+Motor Control Using Relay
+-------------------------
+Button Released | Relay OFF | Motor OFF
+Button Released | Relay OFF | Motor OFF
+Button Pressed | Relay ON | Motor ON
+Button Pressed | Relay ON | Motor ON
+Button Released | Relay OFF | Motor OFF
