@@ -1,0 +1,241 @@
+## Experiment 6: LCD and DHT11 Interfacing
+
+**Q1. What is the full form of LCD?**
+
+Ans: Liquid Crystal Display.
+
+**Q2. What is an LCD?**
+
+Ans: An electronic display device that uses liquid crystals to display information.
+
+**Q3. What is a 16x2 LCD?**
+
+Ans: A character display containing two rows with 16 characters in each row.
+
+**Q4. How many characters can a 16x2 LCD display at a time?**
+
+Ans: 32 characters.
+
+**Q5. How many pins are commonly available on a standard 16x2 LCD?**
+
+Ans: 16 pins.
+
+**Q6. Which controller is commonly used in a 16x2 LCD?**
+
+Ans: HD44780 or a compatible controller.
+
+**Q7. What is the typical operating voltage of a standard 16x2 LCD?**
+
+Ans: 5V.
+
+**Q8. What are the operating modes of a parallel LCD?**
+
+Ans: 4-bit mode and 8-bit mode.
+
+**Q9. What is 4-bit mode?**
+
+Ans: A communication mode in which four data lines are used to transfer information to the LCD.
+
+**Q10. What is 8-bit mode?**
+
+Ans: A communication mode in which eight data lines are used to transfer information to the LCD.
+
+**Q11. Which LCD mode is used in this experiment?**
+
+Ans: 4-bit mode.
+
+**Q12. Why is 4-bit mode preferred?**
+
+Ans: It reduces the number of microcontroller GPIO pins required.
+
+**Q13. Which data pins are used in 4-bit mode?**
+
+Ans: D4, D5, D6 and D7.
+
+**Q14. What is the full form of RS?**
+
+Ans: Register Select.
+
+**Q15. What is the purpose of the RS pin?**
+
+Ans: To select between the LCD instruction register and data register.
+
+**Q16. What happens when RS is LOW?**
+
+Ans: The LCD receives an instruction or command.
+
+**Q17. What happens when RS is HIGH?**
+
+Ans: The LCD receives character data.
+
+**Q18. What is the full form of RW?**
+
+Ans: Read/Write.
+
+**Q19. What is the purpose of the RW pin?**
+
+Ans: To select between reading from and writing to the LCD.
+
+**Q20. Why is RW connected to GND in this experiment?**
+
+Ans: To configure the LCD for write-only operation.
+
+**Q21. What is the purpose of the Enable pin?**
+
+Ans: To control the transfer of commands and data to the LCD.
+
+**Q22. What is VSS?**
+
+Ans: The ground terminal of the LCD.
+
+**Q23. What is VDD?**
+
+Ans: The positive power supply terminal of the LCD.
+
+**Q24. What is the purpose of V0?**
+
+Ans: To adjust LCD contrast.
+
+**Q25. What is a potentiometer?**
+
+Ans: A variable resistor commonly used to adjust voltage.
+
+**Q26. Why is a potentiometer used with an LCD?**
+
+Ans: To adjust the contrast of displayed characters.
+
+**Q27. What potentiometer value is used in this experiment?**
+
+Ans: 10K ohms.
+
+**Q28. What is an LCD backlight?**
+
+Ans: A light source that illuminates the LCD for better visibility.
+
+**Q29. What does the A pin represent?**
+
+Ans: Backlight anode.
+
+**Q30. What does the K pin represent?**
+
+Ans: Backlight cathode.
+
+**Q31. Which library is used for parallel LCD interfacing?**
+
+Ans: LiquidCrystal library.
+
+**Q32. What is the purpose of LiquidCrystal.h?**
+
+Ans: It provides functions for controlling compatible character LCD displays.
+
+**Q33. What is the purpose of lcd.begin(16, 2)?**
+
+Ans: To initialize an LCD with 16 columns and two rows.
+
+**Q34. What is the purpose of lcd.print()?**
+
+Ans: To display characters, strings or numerical values on the LCD.
+
+**Q35. What is the purpose of lcd.setCursor()?**
+
+Ans: To position the cursor at a specified column and row.
+
+**Q36. What does lcd.setCursor(0, 0) represent?**
+
+Ans: The first column of the first row.
+
+**Q37. What does lcd.setCursor(0, 1) represent?**
+
+Ans: The first column of the second row.
+
+**Q38. What is the purpose of lcd.clear()?**
+
+Ans: To clear all displayed characters and return the cursor to its starting position.
+
+**Q39. What is the purpose of lcd.home()?**
+
+Ans: To move the cursor to its starting position without clearing the display.
+
+**Q40. What is the purpose of lcd.write()?**
+
+Ans: To write a character code or byte to the LCD.
+
+**Q41. What is DHT11?**
+
+Ans: A digital sensor used to measure temperature and relative humidity.
+
+**Q42. Which Arduino pin is connected to the DHT11 sensor?**
+
+Ans: Digital pin 7.
+
+**Q43. Which library is used for DHT11 interfacing?**
+
+Ans: DHT sensor library by Adafruit.
+
+**Q44. What is the purpose of dht.begin()?**
+
+Ans: To initialize the DHT11 sensor.
+
+**Q45. What is the purpose of dht.readTemperature()?**
+
+Ans: To read temperature in degree Celsius.
+
+**Q46. What is the purpose of dht.readHumidity()?**
+
+Ans: To read relative humidity as a percentage.
+
+**Q47. What is the purpose of isnan()?**
+
+Ans: To detect invalid sensor readings.
+
+**Q48. What is displayed on the first row of the LCD?**
+
+Ans: Temperature in degree Celsius.
+
+**Q49. What is displayed on the second row of the LCD?**
+
+Ans: Relative humidity as a percentage.
+
+**Q50. What happens when the DHT11 sensor reading fails?**
+
+Ans: The LCD displays a sensor error message.
+
+**Q51. What is the reading interval used in this experiment?**
+
+Ans: Approximately two seconds.
+
+**Q52. What baud rate is used for serial communication?**
+
+Ans: 9600 baud.
+
+**Q53. What is the difference between LCD and LED?**
+
+Ans: An LCD uses liquid crystals to control light and display information, whereas an LED emits light directly when current flows through it.
+
+**Q54. What is an I2C LCD?**
+
+Ans: An LCD equipped with an interface module that allows communication through the I2C protocol.
+
+**Q55. What is the advantage of an I2C LCD?**
+
+Ans: It reduces the number of microcontroller pins required for communication.
+
+**Q56. What are the two main I2C signal lines?**
+
+Ans: SDA and SCL.
+
+**Q57. What is the full form of SDA?**
+
+Ans: Serial Data.
+
+**Q58. What is the full form of SCL?**
+
+Ans: Serial Clock.
+
+**Q59. What are the applications of LCD and DHT11 interfacing?**
+
+Ans: Weather stations, smart homes, environmental monitoring, smart agriculture and industrial monitoring.
+
+**Q60. What is the objective of this experiment?**
+
+Ans: To interface a 16x2 LCD and DHT11 sensor with Arduino and display temperature and humidity readings.
