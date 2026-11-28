@@ -1,0 +1,11 @@
+Execution procedure
+1. Open Arduino IDE and navigate to Library Manager.
+2. Install DHT sensor library by Adafruit.
+3. Install Adafruit Unified Sensor.
+4. Connect the DHT11 sensor according to the connection table.
+5. Save DHT11_Sensor.ino inside a local folder named DHT11_Sensor.
+6. Select Tools → Board → Arduino UNO.
+7. Select the appropriate COM port.
+8. Click Verify and then Upload.
+9. Open Serial Monitor at 9600 baud.
+10. Observe temperature and humidity readings.
