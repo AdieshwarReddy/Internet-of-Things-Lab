@@ -1,0 +1,241 @@
+## Experiment 3: Push Button and Digital Sensor Interfacing
+
+**Q1. What is a push button?**
+
+Ans: An electromechanical switch used to provide manual input to an electronic circuit.
+
+**Q2. What is a sensor?**
+
+Ans: A device that detects physical or environmental conditions and converts them into measurable signals.
+
+**Q3. What is a digital sensor?**
+
+Ans: A sensor that provides discrete digital output signals.
+
+**Q4. What are the two digital logic states?**
+
+Ans: HIGH and LOW.
+
+**Q5. What is the purpose of digitalRead()?**
+
+Ans: To read the digital state of an Arduino input pin.
+
+**Q6. What is the purpose of digitalWrite()?**
+
+Ans: To set a digital output pin to HIGH or LOW.
+
+**Q7. What is a pull-up resistor?**
+
+Ans: A resistor that maintains an input pin at HIGH when no external signal is applied.
+
+**Q8. What is a pull-down resistor?**
+
+Ans: A resistor that maintains an input pin at LOW when no external signal is applied.
+
+**Q9. What is INPUT_PULLUP?**
+
+Ans: An Arduino pin configuration mode that enables the internal pull-up resistor.
+
+**Q10. Why is a pull-up resistor required?**
+
+Ans: To prevent an input pin from floating and producing unpredictable readings.
+
+**Q11. What is a floating input?**
+
+Ans: An input pin without a defined HIGH or LOW voltage level.
+
+**Q12. What is the button state when pressed in our program?**
+
+Ans: LOW.
+
+**Q13. What is the button state when released?**
+
+Ans: HIGH.
+
+**Q14. Which pin is connected to the push button?**
+
+Ans: Digital pin 2.
+
+**Q15. Which pin is connected to the LED?**
+
+Ans: Digital pin 8.
+
+**Q16. What is switch bouncing?**
+
+Ans: Rapid unwanted electrical transitions caused by mechanical switch contacts during pressing or releasing.
+
+**Q17. What is debouncing?**
+
+Ans: A hardware or software technique used to eliminate unwanted switch transitions.
+
+**Q18. What is the full form of IR?**
+
+Ans: Infrared.
+
+**Q19. What is an IR sensor?**
+
+Ans: A sensor that uses infrared radiation to detect objects or other physical conditions.
+
+**Q20. What are the main components of an IR obstacle sensor?**
+
+Ans: An infrared transmitter, infrared receiver and comparator circuit.
+
+**Q21. What is the purpose of the IR transmitter?**
+
+Ans: To emit infrared radiation.
+
+**Q22. What is the purpose of the IR receiver?**
+
+Ans: To detect received or reflected infrared radiation.
+
+**Q23. How does an IR obstacle sensor detect objects?**
+
+Ans: Infrared radiation reflects from nearby objects and reaches the receiver.
+
+**Q24. Is infrared radiation visible to the human eye?**
+
+Ans: No.
+
+**Q25. Which Arduino pin is connected to the IR sensor?**
+
+Ans: Digital pin 3.
+
+**Q26. What is the IR sensor output when an object is detected in our implementation?**
+
+Ans: LOW.
+
+**Q27. What is the IR sensor output when no object is detected?**
+
+Ans: HIGH.
+
+**Q28. What is the purpose of the potentiometer on an IR sensor module?**
+
+Ans: To adjust the detection threshold or sensitivity.
+
+**Q29. Can ambient sunlight affect an IR sensor?**
+
+Ans: Yes. Strong ambient infrared radiation can interfere with detection.
+
+**Q30. What are the applications of IR sensors?**
+
+Ans: Obstacle detection, robotics, object counting and proximity detection.
+
+**Q31. What is the full form of LDR?**
+
+Ans: Light Dependent Resistor.
+
+**Q32. What is an LDR?**
+
+Ans: A light-sensitive resistor whose resistance changes with incident light intensity.
+
+**Q33. What is another name for an LDR?**
+
+Ans: Photoresistor.
+
+**Q34. What happens to LDR resistance in bright light?**
+
+Ans: Its resistance decreases.
+
+**Q35. What happens to LDR resistance in darkness?**
+
+Ans: Its resistance increases.
+
+**Q36. Which principle is used in an LDR?**
+
+Ans: Photoconductivity.
+
+**Q37. Which Arduino pin is connected to the LDR sensor?**
+
+Ans: Digital pin 4.
+
+**Q38. What is DO on an LDR module?**
+
+Ans: Digital Output.
+
+**Q39. What is AO on an LDR module?**
+
+Ans: Analog Output.
+
+**Q40. What is the difference between analog and digital outputs?**
+
+Ans: Analog outputs vary continuously within a range, whereas digital outputs represent discrete states.
+
+**Q41. What is a comparator?**
+
+Ans: An electronic circuit that compares two input voltages and produces an output based on their relationship.
+
+**Q42. Which comparator is commonly used in sensor modules?**
+
+Ans: LM393.
+
+**Q43. What is the purpose of the LDR module potentiometer?**
+
+Ans: To adjust the light detection threshold.
+
+**Q44. When does the LED turn ON in the LDR experiment?**
+
+Ans: When darkness is detected.
+
+**Q45. When does the LED turn OFF in the LDR experiment?**
+
+Ans: When sufficient light is detected.
+
+**Q46. What are the applications of LDR sensors?**
+
+Ans: Automatic streetlights, smart lighting, day-night detection and light monitoring.
+
+**Q47. What is active-LOW logic?**
+
+Ans: A configuration in which a device or detection signal becomes active at LOW.
+
+**Q48. What is active-HIGH logic?**
+
+Ans: A configuration in which a device or detection signal becomes active at HIGH.
+
+**Q49. Do all IR and LDR sensor modules have the same output polarity?**
+
+Ans: No. Output polarity depends on the module design and configuration.
+
+**Q50. What is the purpose of the LED resistor?**
+
+Ans: To limit current and protect the LED and Arduino output pin.
+
+**Q51. What resistor value is used in our experiment?**
+
+Ans: 330 ohms.
+
+**Q52. What is the purpose of common ground?**
+
+Ans: To provide a common voltage reference and current return path for connected components.
+
+**Q53. What is the difference between a sensor and an actuator?**
+
+Ans: A sensor detects physical conditions, whereas an actuator performs a physical action based on a control signal.
+
+**Q54. What is the difference between IR and LDR sensors?**
+
+Ans: An IR obstacle sensor detects reflected infrared radiation, whereas an LDR responds to incident light intensity.
+
+**Q55. What is the difference between a push button and a sensor?**
+
+Ans: A push button requires manual operation, whereas a sensor automatically detects environmental conditions.
+
+**Q56. What baud rate is used in this experiment?**
+
+Ans: 9600 baud.
+
+**Q57. What is the purpose of delay(200)?**
+
+Ans: To introduce a 200-millisecond pause between successive readings.
+
+**Q58. Does delay(200) guarantee complete switch debouncing?**
+
+Ans: No. Reliable debouncing requires appropriate timing and state validation.
+
+**Q59. Can an LDR be connected to an analog input?**
+
+Ans: Yes. A bare LDR can be connected through a voltage divider, or the analog output of a compatible module can be used.
+
+**Q60. What is the objective of this experiment?**
+
+Ans: To demonstrate LED control using manual input, object detection and light detection through Arduino digital input and output pins.
